@@ -1,0 +1,8 @@
+{
+  "exchangeRates": { "USD": 1, "EUR": 0.9, "INR": 90 },
+  "assets": [
+    { "id": "BTC", "name": "Bitcoin", "basePriceUsd": 60000 },
+    { "id": "ETH", "name": "Ethereum", "basePriceUsd": 3000 },
+    { "id": "SOL", "name": "Solana", "basePriceUsd": 150 }
+  ]
+}
