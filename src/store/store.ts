@@ -1,9 +1,8 @@
 import { configureStore } from "@reduxjs/toolkit";
+import { priceHistoryReducer } from "./priceHistorySlice";
 
-// The price history slice replaces this empty reducer in the next PR.
-const rootReducer = (state: Record<string, never> = {}) => state;
-
-export const makeStore = () => configureStore({ reducer: rootReducer });
+export const makeStore = () =>
+  configureStore({ reducer: { priceHistory: priceHistoryReducer } });
 
 export type AppStore = ReturnType<typeof makeStore>;
 export type RootState = ReturnType<AppStore["getState"]>;
